@@ -1,0 +1,19 @@
+{
+  "tag-A": {
+    "type": "box_logger",
+    "interval_s": 10
+  },
+  "truck-1": {
+    "type": "compartment"
+  },
+  "truck-2": {
+    "type": "compartment"
+  },
+  "dock": {
+    "type": "handover"
+  },
+  "tag-B": {
+    "type": "box_logger",
+    "interval_s": 10
+  }
+}

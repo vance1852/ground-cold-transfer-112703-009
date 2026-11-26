@@ -1,0 +1,18 @@
+{"seq": 1, "device": "dock", "kind": "transfer", "at": 0, "box": "BX-A", "holder": "truck-1", "zone": "Z1"}
+{"seq": 2, "device": "dock", "kind": "seal", "at": 0, "box": "BX-A", "closed": true}
+{"seq": 3, "device": "dock", "kind": "delegation", "from": 0, "until": 100, "box": "BX-A", "device_ref": "truck-1", "zone": "Z1", "refs": [1, 2]}
+{"seq": 4, "device": "tag-A", "kind": "range", "box": "BX-A", "boot": 4, "from": 0, "until": 35, "low": 5.0, "high": 6.5}
+{"seq": 5, "device": "tag-A", "kind": "missing", "box": "BX-A", "boot": 4, "from": 35, "until": 62, "refs": [4]}
+{"seq": 6, "device": "dock", "kind": "seal", "at": 58, "box": "BX-A", "closed": false, "refs": [2]}
+{"seq": 7, "device": "dock", "kind": "handover", "at": 62, "box": "BX-A", "from_holder": "truck-1", "holder": "truck-2", "zone": "Z2", "ref": "H-11", "refs": [6]}
+{"seq": 8, "device": "tag-A", "kind": "reboot", "at": 62, "box": "BX-A", "boot": 5}
+{"seq": 9, "device": "dock", "kind": "seal", "at": 63, "box": "BX-A", "closed": true}
+{"seq": 10, "device": "dock", "kind": "delegation", "from": 63, "until": 140, "box": "BX-A", "device_ref": "truck-2", "zone": "Z2", "refs": [7, 9]}
+{"seq": 11, "device": "truck-1", "kind": "range", "zone": "Z1", "from": 35, "until": 63, "low": 5.1, "high": 6.1, "arrived": 72, "rev": 1, "id": "r11"}
+{"seq": 12, "device": "truck-2", "kind": "range", "zone": "Z2", "from": 63, "until": 130, "low": 5.0, "high": 6.5, "rev": 1, "id": "r22"}
+{"seq": 13, "device": "tag-A", "kind": "range", "box": "BX-A", "boot": 4, "from": 58, "until": 62, "low": 6.1, "high": 7.1, "arrived": 100, "refs": [6]}
+{"seq": 14, "device": "tag-A", "kind": "range", "box": "BX-A", "boot": 5, "from": 62, "until": 66, "low": 6.0, "high": 7.0, "arrived": 102, "refs": [8]}
+{"seq": 15, "device": "dock", "kind": "release", "at": 130, "ref": "L-19", "box": "BX-A", "sample": "A-11", "handover": "H-11", "through": 130, "refs": [4, 7, 11, 12, 13, 14]}
+{"seq": 16, "device": "truck-2", "kind": "correct", "zone": "Z2", "from": 66, "until": 116, "low": 8.9, "high": 9.1, "rev": 2, "id": "r22", "arrived": 155, "refs": [12, 15]}
+{"seq": 17, "device": "tag-A", "kind": "range", "box": "BX-A", "boot": 5, "from": 88, "until": 102, "low": 8.6, "high": 9.2, "arrived": 156, "refs": [8]}
+{"seq": 18, "device": "tag-B", "kind": "range", "box": "BX-B", "boot": 2, "from": 0, "until": 130, "low": 4.5, "high": 6.1}

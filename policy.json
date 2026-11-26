@@ -1,0 +1,29 @@
+{
+  "contracts": {
+    "slides": {
+      "min_c": 2,
+      "max_c": 8,
+      "excursion_limit_s": 45,
+      "external_delta_c": 0.5
+    },
+    "controls": {
+      "min_c": 2,
+      "max_c": 10,
+      "excursion_limit_s": 70,
+      "external_delta_c": 1
+    }
+  },
+  "inventory": {
+    "BX-A": {
+      "samples": {
+        "A-11": "slides",
+        "A-12": "controls"
+      }
+    },
+    "BX-B": {
+      "samples": {
+        "B-1": "controls"
+      }
+    }
+  }
+}
